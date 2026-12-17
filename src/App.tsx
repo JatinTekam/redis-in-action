@@ -67,7 +67,7 @@ export default function App() {
   const [database, setDatabase] = useState<Store>({});
   const [dirty, setDirty] = useState<Store>({});
   const [key, setKey] = useState("user:1");
-  const [value, setValue] = useState("Ava");
+  const [value, setValue] = useState("Ishan Joshi");
   const [messages, setMessages] = useState<string[]>([]);
 
   function log(message: string) {
@@ -193,6 +193,7 @@ export default function App() {
             <p className="mt-2 text-muted-foreground">
               Try a read or write and watch the cache and database change.
             </p>
+            <p className="text-muted-foreground">Visualize Redis-inspired cache patterns and database interactions in your browser.</p>
           </div>
           <Button variant="outline" onClick={reset}>
             Reset
